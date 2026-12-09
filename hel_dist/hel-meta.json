@@ -1,0 +1,115 @@
+{
+  "app": {
+    "name": "comps-vue2-ele-plus",
+    "app_group_name": "comps-vue2-ele-plus",
+    "git_repo_url": "",
+    "online_version": "2026.12.9-1",
+    "build_version": "2026.12.9-1"
+  },
+  "version": {
+    "plugin_ver": "4.3.20",
+    "extract_mode": "build",
+    "sub_app_name": "comps-vue2-ele-plus",
+    "sub_app_version": "2026.12.9-1",
+    "src_map": {
+      "webDirPath": "https://melt-js.github.io/comps-vue2-ele-plus/hel_dist",
+      "htmlIndexSrc": "https://melt-js.github.io/comps-vue2-ele-plus/hel_dist/index.html",
+      "extractMode": "all",
+      "iframeSrc": "",
+      "chunkCssSrcList": [],
+      "chunkJsSrcList": [
+        "https://melt-js.github.io/comps-vue2-ele-plus/hel_dist/js/runtime.909144fd.js",
+        "https://melt-js.github.io/comps-vue2-ele-plus/hel_dist/js/vendor.9e6c4022.js",
+        "https://melt-js.github.io/comps-vue2-ele-plus/hel_dist/js/app.2d233e8e.js",
+        "https://melt-js.github.io/comps-vue2-ele-plus/hel_dist/js/chunk-2d2086e3.b3a94ee1.js",
+        "https://melt-js.github.io/comps-vue2-ele-plus/hel_dist/js/chunk-33609fdd.30c01494.js"
+      ],
+      "staticCssSrcList": [],
+      "staticJsSrcList": [
+        "https://unpkg.com/vue@2.7.16/dist/vue.min.js"
+      ],
+      "relativeCssSrcList": [],
+      "relativeJsSrcList": [],
+      "headAssetList": [
+        {
+          "tag": "staticScript",
+          "append": false,
+          "attrs": {
+            "src": "https://unpkg.com/vue@2.7.16/dist/vue.min.js"
+          }
+        },
+        {
+          "tag": "link",
+          "append": true,
+          "attrs": {
+            "href": "https://melt-js.github.io/comps-vue2-ele-plus/hel_dist/js/chunk-2d2086e3.b3a94ee1.js",
+            "rel": "prefetch"
+          }
+        },
+        {
+          "tag": "link",
+          "append": true,
+          "attrs": {
+            "href": "https://melt-js.github.io/comps-vue2-ele-plus/hel_dist/js/chunk-33609fdd.30c01494.js",
+            "rel": "prefetch"
+          }
+        },
+        {
+          "tag": "link",
+          "append": true,
+          "attrs": {
+            "href": "https://melt-js.github.io/comps-vue2-ele-plus/hel_dist/js/app.2d233e8e.js",
+            "rel": "preload",
+            "as": "script"
+          }
+        },
+        {
+          "tag": "link",
+          "append": true,
+          "attrs": {
+            "href": "https://melt-js.github.io/comps-vue2-ele-plus/hel_dist/js/runtime.909144fd.js",
+            "rel": "preload",
+            "as": "script"
+          }
+        },
+        {
+          "tag": "link",
+          "append": true,
+          "attrs": {
+            "href": "https://melt-js.github.io/comps-vue2-ele-plus/hel_dist/js/vendor.9e6c4022.js",
+            "rel": "preload",
+            "as": "script"
+          }
+        }
+      ],
+      "bodyAssetList": [
+        {
+          "tag": "script",
+          "append": true,
+          "attrs": {
+            "src": "https://melt-js.github.io/comps-vue2-ele-plus/hel_dist/js/runtime.909144fd.js"
+          }
+        },
+        {
+          "tag": "script",
+          "append": true,
+          "attrs": {
+            "src": "https://melt-js.github.io/comps-vue2-ele-plus/hel_dist/js/vendor.9e6c4022.js"
+          }
+        },
+        {
+          "tag": "script",
+          "append": true,
+          "attrs": {
+            "src": "https://melt-js.github.io/comps-vue2-ele-plus/hel_dist/js/app.2d233e8e.js"
+          }
+        }
+      ],
+      "otherSrcList": [
+        "https://melt-js.github.io/comps-vue2-ele-plus/hel_dist/favicon.ico",
+        "https://melt-js.github.io/comps-vue2-ele-plus/hel_dist/index.html"
+      ]
+    },
+    "html_content": "<!DOCTYPE html><html lang=\"\"><head><meta charset=\"utf-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>tpl-remote-vue-comp</title><script src=\"https://unpkg.com/vue@2.7.16/dist/vue.min.js\"></script><link href=\"https://melt-js.github.io/comps-vue2-ele-plus/hel_dist/js/chunk-2d2086e3.b3a94ee1.js\" rel=\"prefetch\"><link href=\"https://melt-js.github.io/comps-vue2-ele-plus/hel_dist/js/chunk-33609fdd.30c01494.js\" rel=\"prefetch\"><link href=\"https://melt-js.github.io/comps-vue2-ele-plus/hel_dist/js/app.2d233e8e.js\" rel=\"preload\" as=\"script\"><link href=\"https://melt-js.github.io/comps-vue2-ele-plus/hel_dist/js/runtime.909144fd.js\" rel=\"preload\" as=\"script\"><link href=\"https://melt-js.github.io/comps-vue2-ele-plus/hel_dist/js/vendor.9e6c4022.js\" rel=\"preload\" as=\"script\"></head><body><noscript><strong>We're sorry but @melt-js/comps-vue2-ele-plus doesn't work properly without JavaScript enabled. Please enable it to continue.</strong></noscript><div id=\"app\"></div><script src=\"https://melt-js.github.io/comps-vue2-ele-plus/hel_dist/js/runtime.909144fd.js\"></script><script src=\"https://melt-js.github.io/comps-vue2-ele-plus/hel_dist/js/vendor.9e6c4022.js\"></script><script src=\"https://melt-js.github.io/comps-vue2-ele-plus/hel_dist/js/app.2d233e8e.js\"></script></body></html>"
+  }
+}
